@@ -3,17 +3,8 @@ title skibidi niggas optimizer
 chcp 65001>nul                                       
 
 echo.
-echo.
-echo.
-echo     [34m███░ ██  ▄▄▄        ██████  ██░ ██ ▒██   ██▒[0m
-echo     [34m▓██░ ██▒▒████▄    ▒██    ▒ ▓██░ ██▒▒▒ █ █ ▒░[0m
-echo     [34m▒██▀▀██░▒██  ▀█▄  ░ ▓██▄   ▒██▀▀██░░░  █   ░[0m
-echo     [94m░▓█ ░██ ░██▄▄▄▄██   ▒   ██▒░▓█ ░██  ░ █ █ ▒ [0m
-echo     [94m░▓█▒░██▓ ▓█   ▓██▒▒██████▒▒░▓█▒░██▓▒██▒ ▒██▒[0m
-echo     [94m▒ ░░▒░▒ ▒▒   ▓▒█░▒ ▒▓▒ ▒ ░ ▒ ░░▒░▒▒▒ ░ ░▓ ░ [0m
-echo     [96m▒ ░▒░ ░  ▒   ▒▒ ░░ ░▒  ░ ░ ▒ ░▒░ ░░░   ░▒ ░ [0m
-echo     [96m░  ░░ ░  ░   ▒   ░  ░  ░   ░  ░░ ░ ░    ░   [0m
-echo     [96m ░  ░  ░      ░  ░      ░   ░  ░  ░ ░    ░  [0m
+echo school pc doesnt support ascii title
+echo hashx optimitzator
 echo     v1
 echo.
 echo do you wanna set it at starup? (y/n)
